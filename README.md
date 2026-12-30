@@ -9,7 +9,7 @@ This project demonstrates the application of Machine Learning Operations (MLOps)
 ## Project Links
 
 - GitHub Repository: https://github.com/chanwanwen/LAB-REPORT-6
-- Public Web Application: Pending deployment
+- Public Web Application: https://lab-report-6-enpgnccnabburuyynt8hnj.streamlit.app/
 - GitHub Actions: https://github.com/chanwanwen/LAB-REPORT-6/actions
 
 ## 1. Dataset Description
