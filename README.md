@@ -302,6 +302,3 @@ MLflow was used for experiment tracking, FastAPI was used for model serving, and
 These tools help improve the reproducibility, reliability and maintainability of machine learning applications.
 
 ---
-
-# Original MLOps Lab Documentation
-
